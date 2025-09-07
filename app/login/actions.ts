@@ -3,7 +3,7 @@
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 
-export async function login(formData: FormData) {
+export const login = async (formData: FormData) => {
   const username = formData.get('username');
   const password = formData.get('password');
 
